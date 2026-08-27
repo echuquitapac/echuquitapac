@@ -7,7 +7,7 @@ Arroz con Ketchup
 dn
 
 * 🌍 Estoy radicado en Perukistán
-* ✉️ Puedes contactarme en [echuquitapac@ulasalle.edu.pe](mailto:echuquitapac@ulasalle.edu.pe)![Uploading moto-y2k.svg…]()
+* ✉️ Puedes contactarme en [echuquitapac@ulasalle.edu.pe](mailto:echuquitapac@ulasalle.edu.pe)
 ----------
   
 <img width="270" height="150" alt="moto-cyberpunk-blade" src="https://github.com/user-attachments/assets/2ff0bb45-c53c-4d78-80bb-e74bc537dec8" />
